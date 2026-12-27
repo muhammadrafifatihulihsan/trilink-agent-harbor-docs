@@ -1,4 +1,4 @@
-> **Note:** Source code is kept private. Below is the project overview adapted from its repository (with original badges, icons, and previews). For a demo or technical walkthrough, contact me on [LinkedIn](https://www.linkedin.com/in/muhammad-rafi-fatihul-ihsan-mrfi/) or `rafifatihulihsanm@gmail.com`.
+> **Note:** Source code is kept private. Below is the project overview adapted from its repository (with original badges, icons, and previews). For a demo or technical walkthrough, contact me on [LinkedIn](https://www.linkedin.com/in/rafifatihulihsan/) or `rafifatihulihsanm@gmail.com`.
 
 <p align="center"><img src="assets/logo.png" alt="TriLink Agent Harbor" width="140"></p>
 <h1 align="center">TriLink Agent Harbor</h1>
