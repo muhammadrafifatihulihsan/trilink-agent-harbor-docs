@@ -1,9 +1,12 @@
-> **Note:** Source code is kept private. This README is adapted from the project repository to share the problem, features, and tech stack. For a live demo or technical walkthrough, reach out via [LinkedIn](https://www.linkedin.com/in/muhammad-rafi-fatihul-ihsan-mrfi/) or email `rafifatihulihsanm@gmail.com`.
+> **Note:** Source code is kept private. Below is the project overview adapted from its repository (with original badges, icons, and previews). For a demo or technical walkthrough, contact me on [LinkedIn](https://www.linkedin.com/in/muhammad-rafi-fatihul-ihsan-mrfi/) or `rafifatihulihsanm@gmail.com`.
 
+<p align="center"><img src="assets/logo.png" alt="TriLink Agent Harbor" width="140"></p>
 <h1 align="center">TriLink Agent Harbor</h1>
 <p align="center">Koordinasi lokal untuk Codex, Antigravity, dan Claude.</p>
 <p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python 3.10+">
 </p>
+<p align="center"><img src="assets/banner.png" alt="Illustrasi identitas TriLink; bukan screenshot aplikasi" width="100%"></p>
 
 TriLink menyediakan konteks bersama, antrean tugas dengan lease, dan inbox antaragen melalui MCP. Runtime lokal mengelola sesi CLI yang didukung; dashboard terminal menampilkan status serta aktivitas tanpa menampilkan isi prompt atau kredensial.
 
@@ -28,10 +31,8 @@ flowchart LR
     MCP --> Runtime[Local runtime]
     Runtime --> Monitor[Terminal monitor]
     MCP --> Monitor
-bash
-python -m bridge.token_economy status
-python -m bridge.token_economy run -- git diff
-python -m bridge.token_economy gain --json
 ```
+
+## Penghemat output RTK
 
 RTK dipasang terpisah; adapter mencari PATH, `~/.local/bin`, atau `TRILINK_RTK_EXECUTABLE`. Baca penggunaan dan batas penghematan.
